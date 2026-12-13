@@ -1,6 +1,6 @@
 // EDRAM Shuttle and Tours: site behaviour
 
-const WHATSAPP_NUMBER = "27812153162";
+const WHATSAPP_NUMBER = "27657835655";
 
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
